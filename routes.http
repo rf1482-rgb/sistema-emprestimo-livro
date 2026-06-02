@@ -6,10 +6,10 @@ POST http://localhost:3000/books
 Content-Type: application/json
 
 {
-    "title": "Dom Casmurro",
-    "author": "Machado de Assis",
-    "year": 1899,
-    "category": "Romance"
+    "title": "Harry potter",
+    "author": "J. K.",
+    "year": 1999,
+    "category": "Ação"
 }
 
 ###

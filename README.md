@@ -28,3 +28,12 @@ node -> executar/rodar nossa aplicação
     import { DatabaseMemory } from './database-memory.js'; 
 11. Para testar, instalar a extensão REST CLIENT
     routes.http
+
+# Biblioteca integração com banco de dados
+npm install pg
+# Biblioteca que permite acessar as variáveis de ambiente
+npm install dotenv
+# em um único comando
+npm i pg dotenv
+
+# criar database-postgresql.js
