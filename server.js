@@ -33,7 +33,7 @@ server.get('/books', () => {
 // inserir livros
 // request -> receber os dados enviados pelo cliente
 // response -> retorno algo para o cliente
-server.post('/books', (request, response) => {
+server.post('/books', async (request, response) => {
     // como que eu pego os dados enviados pelo client??
     const { title, author, year, category } = request.body;
 
@@ -55,7 +55,8 @@ server.post('/books', (request, response) => {
     }
 
     // verifricar se existe duplicidade
-    const existingBook = databasePostgres.list().filter((book) => {
+    const retorno = await databasePostgres.list();
+    const existingBook = retorno.find((book) => {
         
         return (
             book.title.toLowerCase() === title.toLowerCase() &&
